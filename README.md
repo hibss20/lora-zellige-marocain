@@ -1,6 +1,6 @@
 # Génération de zellige marocain avec LoRA
 
-Projet d’IA générative visuelle · Hiba Lahyani · 5ᵉ année IASD · EMSI Rabat
+Projet d’IA générative visuelle · Hiba Lahyani & Youssef essahli· 5ᵉ année IASD · EMSI Rabat
 
 Stable Diffusion 1.5 est adapté à la génération de motifs de zellige. Le projet compare le modèle de base et quatre variantes LoRA sur 8 prompts et 3 graines, soit 120 images.
 
